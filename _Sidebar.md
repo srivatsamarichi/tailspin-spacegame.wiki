@@ -1,0 +1,2 @@
+ * [Home](https://github.com/srivatsamarichi/tailspin-spacegame-web/wiki/Home)
+   * [7 habits of Effective DevOps ](https://github.com/srivatsamarichi/tailspin-spacegame-web/wiki/7-habits-of-Effective-DevOps)
